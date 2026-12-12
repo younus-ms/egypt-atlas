@@ -1,0 +1,179 @@
+{
+  "retrieved": "2026-12-12",
+  "built_at": "2026-12-12",
+  "items": [
+    {
+      "id": "geoboundaries",
+      "layer": "boundaries",
+      "name_en": "geoBoundaries — Egypt ADM1 (governorate boundaries)",
+      "name_ar": "geoBoundaries — حدود المحافظات (تقسيم إداري أول)",
+      "url": "https://www.geoboundaries.org/api/current/gbOpen/EGY/ADM1/",
+      "license": "ODbL 1.0 (source: OpenStreetMap, Wambacher)",
+      "publisher": "William & Mary geoBoundaries",
+      "vintage": "boundary year 2017, build 2026-11-02",
+      "status": "verified",
+      "used_for_en": "Map polygons, polygon areas, point-to-governorate assignment",
+      "used_for_ar": "رسم حدود المحافظات، حساب المساحة من الشكل، نسب النقاط للمحافظات"
+    },
+    {
+      "id": "citypopulation",
+      "layer": "population",
+      "name_en": "City Population — Egypt: Administrative Division (compiles CAPMAS)",
+      "name_ar": "City Population — تقسيم مصر الإداري (تجميع لأرقام الجهاز المركزي للتعبئة العامة والإحصاء)",
+      "url": "https://www.citypopulation.de/en/egypt/admin/",
+      "license": "Secondary compilation; figures © CAPMAS",
+      "publisher": "City Population (Thomas Brinkhoff)",
+      "vintage": "censuses 1996-11-19, 2006-11-11, 2017-03-28; estimate 2023-07-01",
+      "status": "secondary",
+      "used_for_en": "Governorate population: 1996, 2006 and 2017 censuses, 1 July 2023 estimate",
+      "used_for_ar": "سكان المحافظات: تعداد 1996 و2006 و2017، وتقدير 1 يوليو 2023"
+    },
+    {
+      "id": "wikipedia-subdivisions",
+      "layer": "population",
+      "name_en": "Wikipedia — Subdivisions of Egypt (areas cite CAPMAS Egypt in Figures)",
+      "name_ar": "ويكيبيديا — تقسيمات مصر (المساحات منقولة عن «مصر في أرقام» — الجهاز المركزي)",
+      "url": "https://en.wikipedia.org/wiki/Subdivisions_of_Egypt",
+      "license": "CC BY-SA 4.0",
+      "publisher": "Wikipedia contributors",
+      "vintage": "retrieved 2026-12-12",
+      "status": "secondary",
+      "used_for_en": "Published governorate areas, capital cities, economic regions",
+      "used_for_ar": "المساحات المنشورة للمحافظات، وعواصم المحافظات، والأقاليم الاقتصادية"
+    },
+    {
+      "id": "ourairports",
+      "layer": "airports",
+      "name_en": "OurAirports — airport data",
+      "name_ar": "OurAirports — بيانات المطارات",
+      "url": "https://ourairports.com/data/",
+      "license": "Public domain",
+      "publisher": "OurAirports",
+      "vintage": "current snapshot (retrieved 2026-12-12)",
+      "status": "verified",
+      "used_for_en": "Airport locations, type, IATA/ICAO codes, scheduled service flag",
+      "used_for_ar": "مواقع المطارات وأنواعها وأكوادها وهل بها رحلات منتظمة"
+    },
+    {
+      "id": "gppd",
+      "layer": "power",
+      "name_en": "WRI Global Power Plant Database v1.3",
+      "name_ar": "قاعدة بيانات محطات الكهرباء العالمية — معهد الموارد العالمية (WRI)",
+      "url": "https://github.com/wri/global-power-plant-database",
+      "license": "CC BY 4.0",
+      "publisher": "World Resources Institute",
+      "vintage": "capacity data years vary by plant (mostly 2013–2021)",
+      "status": "partial",
+      "used_for_en": "Power plant locations, capacity (MW) and primary fuel",
+      "used_for_ar": "مواقع محطات الكهرباء وقدرتها (ميجاوات) ونوع الوقود الأساسي"
+    },
+    {
+      "id": "unlocode",
+      "layer": "ports",
+      "name_en": "UN/LOCODE — United Nations Code for Trade and Transport Locations",
+      "name_ar": "UN/LOCODE — دليل الأمم المتحدة لرموز مواقع التجارة والنقل",
+      "url": "https://unece.org/trade/cefact/unlocode-code-list-country-and-territory",
+      "license": "UNECE open data",
+      "publisher": "UNECE",
+      "vintage": "code list 2024-2 (mirror: github.com/datasets/un-locode)",
+      "status": "verified",
+      "used_for_en": "Egyptian port entries (function code 1 = port) with coordinates",
+      "used_for_ar": "مدخلات الموانئ المصرية (رمز الوظيفة 1 = ميناء) التي لها إحداثيات"
+    },
+    {
+      "id": "pleiades",
+      "layer": "sites",
+      "name_en": "Pleiades — gazetteer of ancient places",
+      "name_ar": "Pleiades — معجم المواقع القديمة",
+      "url": "https://pleiades.stoa.org/",
+      "license": "CC BY 3.0",
+      "publisher": "Institute for the Study of the Ancient World (NYU)",
+      "vintage": "dataset snapshot retrieved 2026-12-12",
+      "status": "partial",
+      "used_for_en": "Ancient place names and locations inside Egypt",
+      "used_for_ar": "أسماء ومواقع قديمة داخل مصر"
+    },
+    {
+      "id": "ne",
+      "layer": "rivers",
+      "name_en": "Natural Earth 1:10m — rivers, lakes, populated places",
+      "name_ar": "Natural Earth مقياس 1:10 مليون — الأنهار والبحيرات والمدن",
+      "url": "https://www.naturalearthdata.com/",
+      "license": "Public domain",
+      "publisher": "Natural Earth",
+      "vintage": "v5.x 10m cultural/physical vectors",
+      "status": "verified",
+      "used_for_en": "Nile and other river lines, lake outlines, city points and populations",
+      "used_for_ar": "خطوط النيل والأنهار والبحيرات ونقاط المدن وتعدادها"
+    },
+    {
+      "id": "worldbank",
+      "layer": "national",
+      "name_en": "World Bank Open Data — Egypt indicators",
+      "name_ar": "البنك الدولي — بيانات مفتوحة: مؤشرات مصر",
+      "url": "https://data.worldbank.org/country/EGY",
+      "license": "CC BY 4.0",
+      "publisher": "World Bank",
+      "vintage": "annual series 1990–2024, retrieved 2026-12-12",
+      "status": "verified",
+      "used_for_en": "National time series: population, GDP, GDP per capita, urbanisation, electricity access, unemployment, life expectancy, arable land",
+      "used_for_ar": "سلاسل زمنية قومية: السكان، الناتج المحلي، نصيب الفرد، التحضر، الكهرباء، البطالة، متوقع الحياة، الأراضي الزراعية"
+    }
+  ],
+  "notes": [
+    {
+      "id": "area-mismatch",
+      "severity": "warn",
+      "en": "Two areas exist for every governorate: the published CAPMAS figure (used for density) and the area measured from the OSM 2017 boundary polygon (used by the map). They disagree by more than 15% for Luxor, Giza, Asyut, Monufia and Dakahlia, because governorate boundaries were redrawn after the CAPMAS figures were published. Both numbers are shown in the detail panel.",
+      "ar": "لكل محافظة مساحتان: المساحة المنشورة عن الجهاز المركزي (وهي المستخدمة في حساب الكثافة)، والمساحة المقيسة من مضلّع الحدود (OSM 2017) التي يرسمها التطبيق. الفرق بينهما يتجاوز 15% في الأقصر والجيزة وأسيوط والمنوفية والدقهلية، لأن الحدود الإدارية تغيّرت بعد نشر أرقام الجهاز المركزي. الرقمان معروضان في لوحة التفاصيل."
+    },
+    {
+      "id": "estimate-2023",
+      "severity": "info",
+      "en": "The 2023 figure is an estimate for 1 July 2023, not a census. Only 1996, 2006 and 2017 are census counts.",
+      "ar": "رقم 2023 تقديري في 1 يوليو 2023 وليس تعدادًا. التعدادات الحقيقية هي 1996 و2006 و2017 فقط."
+    },
+    {
+      "id": "south-sinai",
+      "severity": "warn",
+      "en": "South Sinai shows fewer residents in the 2017 census (102,018) than in 2006 (150,088). This is in the published data and most likely reflects a change in how residents were counted, not a real population collapse.",
+      "ar": "سكان جنوب سيناء في تعداد 2017 (102,018) أقل من تعداد 2006 (150,088). هذا موجود في البيانات المنشورة، والأرجح أنه تغيّر في طريقة الحصر وليس انخفاضًا حقيقيًا في السكان."
+    },
+    {
+      "id": "power-coverage",
+      "severity": "warn",
+      "en": "The WRI power database covers 62 Egyptian plants totalling about 34 GW and its capacity years are mixed. Egypt's actual installed capacity is higher, so use these numbers for comparison between governorates, not as a national total.",
+      "ar": "قاعدة بيانات WRI تغطي 62 محطة في مصر بإجمالي نحو 34 جيجاوات، وسنوات بيانات القدرة متفاوتة. القدرة المركّبة الفعلية في مصر أعلى من ذلك، لذا استخدم الأرقام للمقارنة بين المحافظات لا كإجمالي قومي."
+    },
+    {
+      "id": "gdp-gap",
+      "severity": "warn",
+      "en": "There is no openly published governorate-level GDP, industrial output or electricity-consumption series that this build could verify. Those layers are therefore absent rather than estimated. GDP appears only as a national World Bank series.",
+      "ar": "لا توجد سلسلة منشورة ومتاحة للتحقق من الناتج المحلي أو الإنتاج الصناعي أو استهلاك الكهرباء على مستوى المحافظة. لذلك هذه الطبقات غائبة بدلًا من تقديرها. الناتج المحلي يظهر فقط كسلسلة قومية من البنك الدولي."
+    },
+    {
+      "id": "ports-coverage",
+      "severity": "info",
+      "en": "UN/LOCODE lists 41 Egyptian locations with port function. 25 carry a usable coordinate and are mapped here. The other 16 are named in the port list but not placed on the map: most have no coordinate in the source, and one (Atakka Dry Port) has a coordinate that falls in the Mediterranean.",
+      "ar": "دليل UN/LOCODE يضم 41 موقعًا مصريًا بوظيفة ميناء، منها 25 لها إحداثيات صالحة وهي المرسومة هنا. الـ16 الباقية مذكورة في قائمة الموانئ لكنها غير موضوعة على الخريطة: معظمها بلا إحداثيات في المصدر، وواحد منها (الميناء الجاف في العتاقة) إحداثياته تقع في البحر المتوسط."
+    },
+    {
+      "id": "airports-filter",
+      "severity": "info",
+      "en": "OurAirports lists 144 Egyptian entries including 62 heliports, 10 closed fields and military air bases. This build keeps large, medium and small airports and marks scheduled civil service separately.",
+      "ar": "قاعدة OurAirports تضم 144 مدخلًا مصريًا منها 62 مهبط طائرات مروحية و10 مطارات مغلقة وقواعد جوية عسكرية. هذا الإصدار يحتفظ بالمطارات الكبيرة والمتوسطة والصغيرة ويميّز الرحلات المدنية المنتظمة."
+    },
+    {
+      "id": "pleiades-scope",
+      "severity": "warn",
+      "en": "Pleiades is a gazetteer of the ancient Greek and Roman world. It is not a complete inventory of Egyptian antiquities, and its dates are the dates of the ancient site, not of any modern monument on the same spot.",
+      "ar": "Pleiades معجم للعالم اليوناني والروماني القديم، وليس حصرًا كاملًا للآثار المصرية. تواريخه تخص الموقع القديم وليست تواريخ أي أثر حديث في المكان نفسه."
+    },
+    {
+      "id": "wb-vs-capmas",
+      "severity": "info",
+      "en": "World Bank population (about 116.5 million for 2024) and the CAPMAS-based governorate total (105.2 million for mid-2023) use different definitions and reference dates. Do not add one to the other.",
+      "ar": "عدد سكان البنك الدولي (نحو 116.5 مليون لعام 2024) وإجمالي المحافظات المبني على أرقام الجهاز المركزي (105.2 مليون في منتصف 2023) يستخدمان تعريفين وتاريخين مختلفين. لا تجمعهما."
+    }
+  ]
+}
