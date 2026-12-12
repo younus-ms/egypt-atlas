@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أطلس مصر — Egypt Atlas</title>
+<meta name="description" content="خريطة تفاعلية لبيانات مصر على مستوى المحافظات: السكان والكثافة والمطارات والموانئ ومحطات الكهرباء والمواقع القديمة، من مصادر عامة موثّقة.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b141a'/%3E%3Cpath d='M16 6l10 18H6z' fill='%23e8cf7a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+<script>
+/* surface any runtime error instead of failing silently */
+(function () {
+  function show(msg) {
+    var d = document.getElementById('fatal');
+    if (!d) { document.addEventListener('DOMContentLoaded', function () { show(msg); }); return; }
+    d.hidden = false;
+    d.textContent = msg;
+    document.title = 'ERR ' + msg;
+  }
+  window.addEventListener('error', function (e) {
+    show((e.message || 'error') + ' @ ' + String(e.filename || '').split('/').pop() + ':' + e.lineno);
+  });
+  window.addEventListener('unhandledrejection', function (e) {
+    show('promise: ' + ((e.reason && e.reason.message) || e.reason));
+  });
+})();
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+      <path d="M20 5l14 26H6z" fill="url(#lg)"/>
+      <path d="M20 13l8.5 16h-17z" fill="#0b141a" opacity=".45"/>
+      <defs>
+        <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f0dda0"/><stop offset="1" stop-color="#c79b3c"/>
+        </linearGradient>
+      </defs>
+    </svg>
+    <div class="brandtext">
+      <h1 data-i18n="app.title">أطلس مصر</h1>
+      <p data-i18n="app.subtitle">خريطة تفاعلية لبيانات مصر على مستوى المحافظات</p>
+    </div>
+  </div>
+
+  <div class="searchwrap">
+    <svg class="searchicon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input id="search" type="search" autocomplete="off" spellcheck="false" data-i18n-ph="search.placeholder" placeholder="ابحث…">
+    <div id="searchresults" class="searchresults" hidden></div>
+  </div>
+
+  <div class="topactions">
+    <button id="btn-table" class="btn" type="button" data-i18n="table.title">جدول البيانات</button>
+    <button id="btn-sources" class="btn" type="button" data-i18n="sources.title">المصادر</button>
+    <button id="btn-export" class="btn" type="button" data-i18n="export.title">تصدير</button>
+    <button id="btn-lang" class="btn btn-ghost" type="button" data-i18n="app.lang">English</button>
+  </div>
+</header>
+
+<main class="layout">
+  <aside class="panel" id="panel">
+    <section class="card">
+      <h2 data-i18n="metric.title">تلوين الخريطة</h2>
+      <select id="metric" class="select"></select>
+      <div id="timeline" class="timeline" data-i18n-title="timeline.title" title="السكان عبر الزمن"></div>
+      <p id="metric-note" class="note"></p>
+      <div id="legend" class="legend"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="layers.title">الطبقات</h2>
+      <div id="layers" class="layers"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="rank.title">ترتيب المحافظات</h2>
+      <p class="note" data-i18n="rank.hint">اضغط على أي صف لتحديد المحافظة.</p>
+      <div id="rank" class="rank"></div>
+    </section>
+
+    <section class="card" id="detail-card">
+      <h2 data-i18n="detail.title">التفاصيل</h2>
+      <div id="detail" class="detail"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="national.title">مصر في أرقام</h2>
+      <p class="note" data-i18n="national.note">سلاسل قومية من البنك الدولي.</p>
+      <select id="national-pick" class="select"></select>
+      <div id="national" class="national"></div>
+    </section>
+  </aside>
+
+  <section class="mapwrap" id="mapwrap">
+    <svg id="map" role="img" aria-label="خريطة مصر"></svg>
+    <div class="mapctl">
+      <button type="button" id="btn-zoom-in" class="iconbtn" data-i18n-title="map.zoomIn" title="تكبير">+</button>
+      <button type="button" id="btn-zoom-out" class="iconbtn" data-i18n-title="map.zoomOut" title="تصغير">−</button>
+      <button type="button" id="btn-reset" class="iconbtn" data-i18n-title="map.reset" title="إعادة الضبط">⟲</button>
+    </div>
+    <div class="tooltip" id="tooltip" hidden></div>
+    <div class="scalebar" id="scalebar"></div>
+    <div class="attrib" data-i18n="map.attribution"></div>
+    <button type="button" id="btn-panel" class="btn panel-toggle" data-i18n="app.panel">البيانات</button>
+  </section>
+</main>
+
+<footer class="statusbar">
+  <span id="status-visible"></span>
+  <span id="status-zoom"></span>
+  <span id="status-built"></span>
+</footer>
+
+<dialog id="dlg-sources" class="dialog">
+  <div class="dialog-head">
+    <h2 data-i18n="sources.title">المصادر والتحقق</h2>
+    <button type="button" class="iconbtn" data-close>×</button>
+  </div>
+  <div class="dialog-body" id="sources-body"></div>
+</dialog>
+
+<dialog id="dlg-table" class="dialog dialog-wide">
+  <div class="dialog-head">
+    <h2 data-i18n="table.title">جدول بيانات المحافظات</h2>
+    <div class="dialog-actions">
+      <button type="button" class="btn" id="btn-export-table" data-i18n="table.export">تصدير CSV</button>
+      <button type="button" class="iconbtn" data-close>×</button>
+    </div>
+  </div>
+  <div class="dialog-body" id="table-body"></div>
+</dialog>
+
+<div class="fatal" id="fatal" hidden></div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="js/i18n.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/map.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
