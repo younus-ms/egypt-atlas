@@ -1,0 +1,28 @@
+code,name_en,name_ar,capital_en,capital_ar,region_en,region_ar,area_km2,pop_1996,pop_2006,pop_2017,pop_2023
+EG-ALX,Alexandria,الإسكندرية,Alexandria,الإسكندرية,Alexandria,الإسكندرية,2300,3339076,4123869,5163750,5546663
+EG-ASN,Aswan,أسوان,Aswan,أسوان,South Upper Egypt,جنوب الصعيد,62726,960510,1186482,1473975,1656218
+EG-AST,Asyut,أسيوط,Asyut,أسيوط,Asyut,أسيوط,25926,2802334,3444967,4383289,5061934
+EG-BA,Red Sea,البحر الأحمر,Hurghada,الغردقة,South Upper Egypt,جنوب الصعيد,119099,157314,288661,359888,403077
+EG-BH,Beheira,البحيرة,Damanhur,دمنهور,Alexandria,الإسكندرية,9826,3994297,4747283,6171613,6878289
+EG-BNS,Beni Suef,بني سويف,Beni Suef,بني سويف,North Upper Egypt,شمال الصعيد,10954,1859213,2291618,3154100,3592039
+EG-C,Cairo,القاهرة,Cairo,القاهرة,Greater Cairo,القاهرة الكبرى,3085,6800991,7902085,9539673,10248385
+EG-DK,Dakahlia,الدقهلية,Mansoura,المنصورة,Delta,الدلتا,3538,4223338,4989997,6492381,7050004
+EG-DT,Damietta,دمياط,Damietta,دمياط,Delta,الدلتا,910,913555,1097339,1496765,1618239
+EG-FYM,Faiyum,الفيوم,Faiyum,الفيوم,North Upper Egypt,شمال الصعيد,6068,1989772,2511027,3596954,4080645
+EG-GH,Gharbia,الغربية,Tanta,طنطا,Delta,الدلتا,1942,3404339,4011320,4999633,5439085
+EG-GZ,Giza,الجيزة,Giza,الجيزة,Greater Cairo,القاهرة الكبرى,13184,4784095,6294319,8632021,9514540
+EG-IS,Ismailia,الإسماعيلية,Ismailia,الإسماعيلية,Suez Canal,القناة,5067,714828,953006,1303993,1452743
+EG-JS,South Sinai,جنوب سيناء,El Tor,الطور,Suez Canal,القناة,31272,54806,150088,102018,116479
+EG-KB,Qalyubia,القليوبية,Banha,بنها,Greater Cairo,القاهرة الكبرى,1124,3281135,4251672,5627420,6137688
+EG-KFS,Kafr el-Sheikh,كفر الشيخ,Kafr el-Sheikh,كفر الشيخ,Delta,الدلتا,3467,2223383,2620208,3362185,3718316
+EG-KN,Qena,قنا,Qena,قنا,South Upper Egypt,جنوب الصعيد,10798,2027603,2499964,3164281,3640916
+EG-LX,Luxor,الأقصر,Luxor,الأقصر,South Upper Egypt,جنوب الصعيد,460,775551,959003,1250209,1400640
+EG-MN,Minya,المنيا,Minya,المنيا,North Upper Egypt,شمال الصعيد,32279,3310129,4166299,5497095,6337595
+EG-MNF,Monufia,المنوفية,Shibin el-Kom,شبين الكوم,Delta,الدلتا,2499,2760429,3270431,4301601,4736945
+EG-MT,Matrouh,مطروح,Marsa Matruh,مرسى مطروح,Alexandria,الإسكندرية,166563,212001,323381,425624,547702
+EG-PTS,Port Said,بورسعيد,Port Said,بورسعيد,Suez Canal,القناة,1345,472331,570603,749371,791749
+EG-SHG,Sohag,سوهاج,Sohag,سوهاج,South Upper Egypt,جنوب الصعيد,11022,3123114,3747289,4967409,5727271
+EG-SHR,Sharqia,الشرقية,Zagazig,الزقازيق,Suez Canal,القناة,4911,4281068,5354041,7163824,7909342
+EG-SIN,North Sinai,شمال سيناء,Arish,العريش,Suez Canal,القناة,28992,252160,343681,450328,508109
+EG-SUZ,Suez,السويس,Suez,السويس,Suez Canal,القناة,9002,417526,512135,728180,792551
+EG-WAD,New Valley,الوادي الجديد,Kharga,الخارجة,Asyut,أسيوط,440098,141774,187263,241247,266926
