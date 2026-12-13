@@ -61,7 +61,7 @@ npm run all                     # fetch ثم build ثم verify ثم bundle
 
 ### الملفات الجاهزة على Drive
 
-https://drive.google.com/drive/folders/1KjbyrGwvui5SNZ3DXNV3TazSYtf9Cv8c
+Packaged builds and binaries are available from the project owner.
 
 - `egypt-atlas.zip` نسخة كاملة
 
@@ -124,6 +124,6 @@ Not tested, and stated inside the app too:
 
 ### Files on Drive
 
-https://drive.google.com/drive/folders/1KjbyrGwvui5SNZ3DXNV3TazSYtf9Cv8c
+Packaged builds and binaries are available from the project owner.
 
 - `egypt-atlas.zip`: the full build
